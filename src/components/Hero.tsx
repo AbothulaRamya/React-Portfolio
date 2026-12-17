@@ -36,15 +36,22 @@ const Hero = () => {
               href="#projects"
               className="inline-flex items-center justify-center rounded-full bg-cyan px-6 py-3 text-sm font-semibold text-slate-950 transition hover:-translate-y-0.5 hover:bg-cyan/90"
             >
-              View Projects
+              View My Projects
             </a>
             <a
               href={siteConfig.resume}
-              target="_blank"
-              rel="noopener noreferrer"
+              download="Ramya_Data_Analyst_Resume.pdf"
               className="inline-flex items-center justify-center rounded-full border border-slate-300 dark:border-white/10 bg-transparent dark:bg-white/5 px-6 py-3 text-sm font-semibold text-slate-900 dark:text-white transition hover:-translate-y-0.5 hover:border-cyan hover:text-cyan"
             >
-              View Resume
+              Download Resume
+              <Download className="ml-2" size={18} />
+            </a>
+            <a
+              href="#contact"
+              className="inline-flex items-center justify-center rounded-full border border-slate-300 dark:border-white/10 bg-transparent dark:bg-white/5 px-6 py-3 text-sm font-semibold text-slate-900 dark:text-white transition hover:-translate-y-0.5 hover:border-cyan hover:text-cyan"
+            >
+              Contact Me
+              <ArrowRight className="ml-2" size={18} />
             </a>
           </div>
         </motion.div>
